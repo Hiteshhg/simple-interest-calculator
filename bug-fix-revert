@@ -1,0 +1,10 @@
+$ curl -s https://api.github.com/repos/ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub/pulls/1
+
+{
+  "html_url": "https://github.com/ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub/pull/1",
+  "head": {
+    "repo": {
+      "full_name": "Hiteshhg/mcino-Introduction-to-Git-and-GitHub"
+    }
+  }
+}
